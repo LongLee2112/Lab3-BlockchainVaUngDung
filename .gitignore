@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Next.js / Frontend build outputs
+.next/
+out/
+.vercel
+
+# Hardhat / Solidity build & local deployment artifacts
+cache/
+artifacts/
+typechain-types/
+packages/hardhat/deployments/localhost/
+**/packages/hardhat/deployments/localhost/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
