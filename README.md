@@ -10,8 +10,8 @@
 | # | Challenge | Thư mục | Contract (Sepolia Etherscan) | Demo (Vercel) | Trạng thái |
 |---|---|---|---|---|---|
 | 0 | Challenge 0: Tokenization | `challenge-0-tokenization` | 0x6bdb6491e769e82a221d660da3190482aba58e46 | https://nextjs-gold-ten-35.vercel.app | Đã hoàn thành |
-| 1 | Challenge 1: Crowdfunding / Decentralized Staking | `challenge-1-crowdfunding` | — | — | Chưa bắt đầu |
+| 1 | Challenge 1: Crowdfunding / Decentralized Staking | `challenge-1-crowdfunding` | 0x206166d6eee4604fdd8540cdd19264dca9c56445 | https://lab3-challenge-1-crowdfunding.vercel.app | Đã hoàn thành |
 | 2 | Challenge 2: Token Vendor | `challenge-2-token-vendor` | — | — | Chưa bắt đầu |
 | 3 | Challenge 3: Dice Game | `challenge-3-dice-game` | — | — | Chưa bắt đầu |
 | 4 | Challenge 4: Build a DEX | `challenge-4-dex` | — | — | Chưa bắt đầu |
-| 5 | Challenge 5: Oracles (xác nhận theo web) | `challenge-5-oracles` | — | — | Chưa bắt đầu |
+| 5 | Challenge 5: Oracles | `challenge-5-oracles` | — | — | Chưa bắt đầu |
