@@ -3,13 +3,13 @@
 ## Thông tin sinh viên
 - **MSSV:** `23127412`
 - **GitHub Repository:** https://github.com/LongLee2112/Lab3-BlockchainVaUngDung
-- **SpeedRun Ethereum Builder Profile:** *(Sẽ cập nhật sau khi kết nối ví)*
+- **SpeedRun Ethereum Builder Profile:** https://speedrunethereum.com/builders/0x964a3711217FfFfdb9bAde555872B6F29ce2d75F
 
 ## Tiến độ phần Cá nhân (Challenge 0 → 5)
 
 | # | Challenge | Thư mục | Contract (Sepolia Etherscan) | Demo (Vercel) | Trạng thái |
 |---|---|---|---|---|---|
-| 0 | Challenge 0: Tokenization | `challenge-0-tokenization` | — | — | Chưa bắt đầu |
+| 0 | Challenge 0: Tokenization | `challenge-0-tokenization` | 0x6bdb6491e769e82a221d660da3190482aba58e46 | https://nextjs-gold-ten-35.vercel.app | Đã hoàn thành |
 | 1 | Challenge 1: Crowdfunding / Decentralized Staking | `challenge-1-crowdfunding` | — | — | Chưa bắt đầu |
 | 2 | Challenge 2: Token Vendor | `challenge-2-token-vendor` | — | — | Chưa bắt đầu |
 | 3 | Challenge 3: Dice Game | `challenge-3-dice-game` | — | — | Chưa bắt đầu |
